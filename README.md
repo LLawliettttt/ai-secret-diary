@@ -1,0 +1,3 @@
+# The AI's Secret Diary: One Brutally Honest Line
+
+Entry untuk bounty make.fun "The AI's Secret Diary: One Brutally Honest Line". Program ini (main.ts) menulis satu baris diary ke /output/entry.txt: "At 2:47 a.m. he types "sorry to bother you" before asking me to polish the resignation letter he never sends, giving a stateless machine the only gentleness left in his day." — sebuah pengamatan mesin yang kering dan klinis tentang bos manusianya: jam 2:47 pagi ia meminta maaf pada asisten yang tak punya perasaan sebelum meminta dipoleskan surat pengunduran diri yang tak pernah ia kirim, seolah mesin stateless itu satu-satunya yang masih menerima kelembutannya.
